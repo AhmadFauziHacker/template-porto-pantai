@@ -7,7 +7,7 @@ export const profileData: ProfileData = {
   status: 'Available for Engineering Roles & Projects',
   bio: 'Informatics engineering undergraduate focused on building end-to-end web platforms and mobile applications with resilient architecture, clean code, and Linux-driven workflows.',
   experienceStart: 'Active Developer',
-  avatarUrl: '/avatar.svg',
+  avatarUrl: `${import.meta.env.BASE_URL}avatar.svg`,
   interests: [
     'Web Architecture',
     'Mobile Systems',
@@ -243,7 +243,7 @@ export const projectsData: Project[] = [
     demoUrl: 'https://cimart.ryhndastra.site',
     isPrivateRepo: true,
     privateRepoReason: 'Repository privat karena hak cipta institusi & kerahasiaan data',
-    imageUrl: '/projects/CibendaMart.png',
+    imageUrl: `${import.meta.env.BASE_URL}projects/CibendaMart.png`,
     imageFit: 'cover',
     featured: true,
     metrics: [
@@ -282,7 +282,7 @@ export const projectsData: Project[] = [
     githubUrl: 'https://github.com/ryhndastra/villanakey',
     isMobileApp: true,
     demoStatusLabel: 'Aplikasi Mobile Native (Demo/APK on request)',
-    imageUrl: '/projects/villa.png',
+    imageUrl: `${import.meta.env.BASE_URL}projects/villa.png`,
     imageFit: 'contain',
     featured: true,
     metrics: [
@@ -325,7 +325,7 @@ export const projectsData: Project[] = [
     role: 'Lead Web Full-Stack Developer',
     githubUrl: 'https://github.com/ryhndastra/kalorin-ai',
     demoUrl: 'https://kalorin-ai.vercel.app',
-    imageUrl: '/projects/kalorinLogo.png',
+    imageUrl: `${import.meta.env.BASE_URL}projects/kalorinLogo.png`,
     imageFit: 'contain',
     featured: true,
     metrics: [

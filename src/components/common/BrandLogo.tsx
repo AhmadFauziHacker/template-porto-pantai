@@ -26,7 +26,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
     <div className={`inline-flex items-center gap-2.5 ${className}`}>
       <div className="relative flex items-center justify-center transition-transform group-hover:scale-105 select-none">
         <img
-          src="/ryhndastra.png"
+          src={`${import.meta.env.BASE_URL}ryhndastra.png`}
           alt="Reyhand Astra Logo"
           className={`${currentSize.img} object-contain drop-shadow-md`}
           loading="eager"
