@@ -1,9 +1,9 @@
 import type { ProfileData, Project, TechItem, ExperienceItem } from '../types/portfolio';
 
 export const profileData: ProfileData = {
-  name: 'Reyhand Astra',
+  name: 'Ahmad Fauzi Ramadhan',
   tagline: 'Full-Stack & Mobile Developer',
-  education: 'Teknik Informatika (S1) • Universitas Widyatama',
+  education: 'Sistem Informasi (S1) • Universitas Subang',
   status: 'Available for Engineering Roles & Projects',
   bio: 'Informatics engineering undergraduate focused on building end-to-end web platforms and mobile applications with resilient architecture, clean code, and Linux-driven workflows.',
   experienceStart: 'Active Developer',
@@ -16,7 +16,7 @@ export const profileData: ProfileData = {
     'Reactive Interfaces'
   ],
   contact: {
-    email: 'ryhndastra@gmail.com',
+    email: 'ahmadfauzy0510@gmail.com',
     github: 'https://github.com/ryhndastra',
     linkedin: 'https://linkedin.com/in/reyhand-astra',
     location: 'Indonesia'
